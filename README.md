@@ -2,7 +2,7 @@
 
 Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only.
 
-For ARK: Survival Evolved (ArkApi 3.56). Work in progress - not in the confirmed-working set yet.
+For ARK: Survival Evolved (ArkApi 3.56). Tested and working.
 
 - [`release`](release): the DLL and configs as running on the servers (webhooks, passwords and tokens blanked).
 
